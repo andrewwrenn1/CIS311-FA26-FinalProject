@@ -1,21 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Wild Blueberry! – Snack'n Waffles</title>
-  <meta name="description"
-    content="Wild Blueberry Snack'n Waffles: ready to eat, already sweet. Six individually wrapped waffles per box.">
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-
+  <meta name="description" content="Explore Wild Blueberry Snack'n Waffles and discover more flavors.">
+  <title>Wild Blueberry | Snack'n Waffles</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Asap:wght@400;600;700&family=Just+Another+Hand&family=Lato:wght@400;700&family=Open+Sans:wght@400;700&display=swap"
-    rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Asap:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="dist/output.css">
+  <link rel="stylesheet" href="src/site.css">
   <script src="js/main.js" defer></script>
 </head>
 
@@ -73,74 +68,161 @@
 
 
   <main id="main">
-    <!-- ===================== HERO ===================== -->
-   
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">A little sweetness for your day</p>
+          <h1>Wild<br>Blueberry!</h1>
+          <p>Big blueberry flavor in a waffle you can take anywhere.</p>
+          <a class="button button-yellow" href="#product">Explore the waffle</a>
+        </div>
+        <div class="hero-art">
+          <img class="hero-waffle" src="assets/images/hero-waffle.png" alt="" width="400" height="400">
+          <img class="hero-pack" src="assets/images/hero-pack.png" alt="Wild Blueberry waffle in its wrapper" width="480" height="480">
+        </div>
+      </div>
+    </section>
 
-    <!-- ===================== PRODUCT ===================== -->
-    
+    <!-- Product details and gallery -->
+    <section id="product" class="container product-section" aria-labelledby="product-title">
+      <div class="gallery" aria-label="Product photos">
+        <div class="gallery-track" id="gallery-track" tabindex="0" aria-label="Scrollable waffle photos">
+          <img src="assets/images/gallery-1.png" alt="Wild Blueberry waffle box" width="1200" height="1200">
+          <img src="assets/images/gallery-2.png" alt="Individually wrapped blueberry waffle" width="1200" height="1200" loading="lazy">
+          <img src="assets/images/gallery-3.jpg" alt="Wild Blueberry product photo 3" width="1200" height="1200" loading="lazy">
+          <img src="assets/images/gallery-4.jpg" alt="Wild Blueberry product photo 4" width="1200" height="1200" loading="lazy">
+          <img src="assets/images/gallery-5.jpg" alt="Wild Blueberry product photo 5" width="1200" height="1200" loading="lazy">
+        </div>
+        <div class="gallery-controls" aria-label="Choose product photo">
+          <button type="button" data-slide="0" aria-label="Show product photo 1" aria-current="true"><img src="assets/images/gallery-1-thumb.png" alt="" width="240" height="240"></button>
+          <button type="button" data-slide="1" aria-label="Show product photo 2"><img src="assets/images/gallery-2-thumb.png" alt="" width="240" height="240"></button>
+          <button type="button" data-slide="2" aria-label="Show product photo 3"><img src="assets/images/gallery-3-thumb.jpg" alt="" width="240" height="240"></button>
+          <button type="button" data-slide="3" aria-label="Show product photo 4"><img src="assets/images/gallery-4-thumb.jpg" alt="" width="240" height="240"></button>
+          <button type="button" data-slide="4" aria-label="Show product photo 5"><img src="assets/images/gallery-5-thumb.jpg" alt="" width="240" height="240"></button>
+        </div>
+      </div>
+      <div class="product-copy">
+        <p class="eyebrow purple-text">Meet your new favorite snack</p>
+        <h2 id="product-title">Wild Blueberry</h2>
+        <p>Whether you are heading to class, packing lunch, or looking for an afternoon snack, these sweet blueberry waffles are an easy option.</p>
+        <ul class="features">
+          <li>Six separately wrapped waffles in each box</li>
+          <li>Ready to eat without adding syrup</li>
+          <li>Made in a nut-free facility</li>
+          <li>No artificial colors or flavors</li>
+        </ul>
+        <div class="accordions">
+          <details name="product-details">
+            <summary>Ingredients</summary>
+            <div class="accordion-content">
+              <p>Main ingredients include whole wheat and enriched flour, beet sugar, eggs, palm fruit oil, milk, blueberry pieces, yeast, butter and salt.</p>
+              <p><strong>Allergens:</strong> Milk, eggs and wheat.</p>
+              <p>See the <a href="https://snacknwaffles.com/products/wildblueberry">official product label and ingredient list</a> for full details.</p>
+            </div>
+          </details>
+          <details name="product-details">
+            <summary>Nutrition</summary>
+            <div class="accordion-content">
+              <table>
+                <caption>Wild Blueberry nutrition facts (per serving)</caption>
+                <tbody>
+                  <tr><th scope="row">Serving size</th><td>1 waffle (55 g)</td></tr>
+                  <tr><th scope="row">Servings per box</th><td>6</td></tr>
+                  <tr><th scope="row">Calories</th><td>200</td></tr>
+                  <tr><th scope="row">Total fat</th><td>8 g</td></tr>
+                  <tr><th scope="row">Saturated fat</th><td>3 g</td></tr>
+                  <tr><th scope="row">Trans fat</th><td>0 g</td></tr>
+                  <tr><th scope="row">Cholesterol</th><td>25 mg</td></tr>
+                  <tr><th scope="row">Sodium</th><td>230 mg</td></tr>
+                  <tr><th scope="row">Total carbohydrate</th><td>30 g</td></tr>
+                  <tr><th scope="row">Dietary fiber</th><td>2 g</td></tr>
+                  <tr><th scope="row">Total sugars</th><td>12 g</td></tr>
+                  <tr><th scope="row">Added sugars</th><td>11 g</td></tr>
+                  <tr><th scope="row">Protein</th><td>5 g</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
 
-    <!-- ===================== PARALLAX BANNER ===================== -->
-   
+    <!-- More flavors -->
+    <section id="flavors" class="flavors-section" aria-labelledby="flavors-title">
+      <div class="container">
+        <p class="eyebrow purple-text">Mix things up</p>
+        <h2 id="flavors-title">More flavors to try</h2>
+        <div class="flavor-grid">
+          <a class="flavor-card" href="https://snacknwaffles.com/products/butterymaple">
+            <img src="assets/images/flavor-buttery-maple-box.png" alt="" width="600" height="600" loading="lazy">
+            <h3>Buttery Maple</h3>
+            <p>A classic maple flavor.</p>
+            <span class="flavor-link">View flavor &rarr;</span>
+          </a>
+          <a class="flavor-card" href="https://snacknwaffles.com/products/sweetcinnamon">
+            <img src="assets/images/flavor-sweet-cinnamon-box.png" alt="" width="600" height="600" loading="lazy">
+            <h3>Sweet Cinnamon</h3>
+            <p>A warm cinnamon twist.</p>
+            <span class="flavor-link">View flavor &rarr;</span>
+          </a>
+          <a class="flavor-card" href="https://snacknwaffles.com/products/cosmic-confetti">
+            <img src="assets/images/flavor-cosmic-confetti-box.png" alt="" width="600" height="600" loading="lazy">
+            <h3>Cosmic Confetti</h3>
+            <p>A colorful change of pace.</p>
+            <span class="flavor-link">View flavor &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
 
-
-    <!-- ===================== MORE FLAVORS ===================== -->
- 
-
-    <!-- ===================== TESTIMONIALS ===================== -->
-    
+    <!-- Parallax photo band -->
+    <section class="photo-band" aria-labelledby="band-title">
+      <div class="band-copy">
+        <h2 id="band-title">Good snacks. Good days.</h2>
+        <p>From the lunchbox to the road, take a waffle along.</p>
+      </div>
+    </section>
   </main>
 
-  <!-- ===================== FOOTER ===================== -->
-  <footer class="">
-    
-
-    <nav aria-label="Footer">
-      <ul>
-        <li><a class="hover:opacity-70" href="#">Snack'n Waffles</a></li>
-        <li><a class="hover:opacity-70" href="#">Stuffed</a></li>
-        <li><a class="hover:opacity-70" href="#">Find us</a></li>
-        <li><a class="hover:opacity-70" href="#">Food service</a></li>
-        <li><a class="hover:opacity-70" href="#">About us</a></li>
-        <li><a class="hover:opacity-70" href="#">FAQ</a></li>
-        <li><a class="hover:opacity-70" href="#">Contact</a></li>
-      </ul>
-    </nav>
-
-    <img class="" src="assets/images/logo-white.png" alt="Snack'n Waffles" width="400" height="400"
-      loading="lazy">
-
-    <ul class="">
-      <li>
-        <a class="" href="https://www.instagram.com/snacknwaffles/" target="_blank"
-          rel="noopener">
-          <svg class="icon fill-current" aria-hidden="true">
-            <use href="#icon-instagram" />
-          </svg>
-        </a>
-      </li>
-      <li>
-        <a class="" href="https://www.facebook.com/SnacknWafflesOfficial" target="_blank"
-          rel="noopener">
-          <svg class="icon fill-current" aria-hidden="true">
-            <use href="#icon-facebook" />
-          </svg>
-        </a>
-      </li>
-      <li>
-        <a class=""" href="https://www.tiktok.com/@snacknwaffles" target="_blank"
-          rel="noopener">
-          <svg class="icon fill-current" aria-hidden="true">
-            <use href="#icon-tiktok" />
-          </svg>
-        </a>
-      </li>
-    </ul>
-
-    <p class="">Stuffed Snack'n Waffles: Protected by U.S. Patent US 11,910,799 &amp; other pending patent
-      applications.</p>
-    <p class="">&copy; Snack'n Waffles <span
-        data-year>2026</span></p>
+  <!-- Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top"><img src="assets/images/logo-white.png" alt="Snack'n Waffles home" width="400" height="400" loading="lazy"></a>
+        <p>A sweet snack for wherever the day takes you.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <nav aria-label="Footer">
+          <a href="#product">Wild Blueberry</a>
+          <a href="#flavors">More Flavors</a>
+          <a href="https://snacknwaffles.com/pages/find-us">Find Us</a>
+          <a href="https://snacknwaffles.com/">Official Website</a>
+        </nav>
+      </div>
+      <div>
+        <h2>Stay in touch</h2>
+        <form id="newsletter" novalidate>
+          <label for="email">Email address</label>
+          <div class="newsletter-row">
+            <input id="email" type="email" name="email" placeholder="you@example.com" required aria-describedby="form-message">
+            <button class="button button-yellow" type="submit">Subscribe</button>
+          </div>
+          <p id="form-message" role="status"></p>
+          <p class="demo-note">Class project demo; no emails are collected.</p>
+        </form>
+        <div class="social-links">
+          <a href="https://www.instagram.com/snacknwaffles/" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt="" width="22" height="22"></a>
+          <a href="https://www.facebook.com/SnacknWafflesOfficial" aria-label="Facebook"><img src="assets/icons/facebook.svg" alt="" width="22" height="22"></a>
+          <a href="https://www.tiktok.com/@snacknwaffles" aria-label="TikTok"><img src="assets/icons/tiktok.svg" alt="" width="22" height="22"></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span data-year>2026</span> Snack'n Waffles. Classroom project.</p>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
   </footer>
 </body>
-
 </html>
